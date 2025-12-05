@@ -1,0 +1,8 @@
+{
+  "short_name": "ArenaZone",
+  "name": "ArenaZone Sports App",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#778873",
+  "background_color": "#ffffff"
+}
